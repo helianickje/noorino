@@ -317,6 +317,9 @@ app.put("/api/progress", async (req, res) => {
   }
 });
 // نمایش صفحه‌های بازی
+app.get("/index.html", (req, res) => {
+  res.sendFile(path.join(__dirname, "index.html"));
+});
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "index.html"));
 });
